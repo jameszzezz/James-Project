@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detroit Hidden Gems - Neighborhoods</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+<header >
+<div class="brand-mark" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+<h1 data-i18n="Detroit Hidden Gems">Detroit Hidden Gems</h1>
+<nav class="flex flex-wrap justify-center">
+<a class="nav-link" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> <span data-i18n="Home">Home</span></a>
+<a class="nav-link" href="explore.html"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="Explore">Explore</span></a>
+<a class="nav-link" href="neighborhoods.html"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> <span data-i18n="Neighborhoods">Neighborhoods</span></a>
+<a class="nav-link" href="places.html"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> <span data-i18n="Places">Places</span></a>
+<a class="nav-link" href="about.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-i18n="About">About</span></a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Dark mode</span></button>
+<label class="language-control" for="language-select">Language: <select aria-label="Select language" id="language-select"><option value="en">English</option><option value="es">Español</option></select></label></nav>
+</header>
+
+<main class="max-w-6xl mx-auto">
+<h2 data-i18n="Detroit Neighborhoods">Detroit Neighborhoods</h2>
+
+<p data-i18n="Each Detroit neighborhood has its own history, food, and places to explore. Here are a few areas to learn about.">Each Detroit neighborhood has its own history, food, and places to explore. Here are a few areas to learn about.</p>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Corktown">Corktown</h3>
+<img alt="City street" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Corktown has historic buildings, restaurants, local businesses, and walkable streets.">Corktown has historic buildings, restaurants, local businesses, and walkable streets.</p>
+<p><a data-i18n="Learn about Corktown" href="https://visitdetroit.com/neighborhoods/corktown/">Learn about Corktown</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Midtown">Midtown</h3>
+<img alt="City architecture" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Midtown has museums, schools, restaurants, and cultural places.">Midtown has museums, schools, restaurants, and cultural places.</p>
+<p><a data-i18n="Learn about Midtown" href="https://visitdetroit.com/neighborhoods/midtown/">Learn about Midtown</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Eastern Market">Eastern Market</h3>
+<img alt="Fresh produce at a market" src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Eastern Market is known for food vendors, local products, public art, and community events.">Eastern Market is known for food vendors, local products, public art, and community events.</p>
+<p><a data-i18n="Eastern Market website" href="https://easternmarket.org/">Eastern Market website</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Mexicantown">Mexicantown</h3>
+<img alt="City buildings" src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Mexicantown has Mexican restaurants, bakeries, and local shops.">Mexicantown has Mexican restaurants, bakeries, and local shops.</p>
+<p><a data-i18n="Detroit visitor information" href="https://visitdetroit.com/">Detroit visitor information</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Downtown Detroit">Downtown Detroit</h3>
+<p data-i18n="Downtown has restaurants, public spaces, sports venues, theaters, and places to see the city's architecture.">Downtown has restaurants, public spaces, sports venues, theaters, and places to see the city's architecture.</p>
+<p><a href="https://visitdetroit.com/">Downtown Detroit visitor information</a></p>
+</div>
+
+<h2 data-i18n="Neighborhood Videos">Neighborhood Videos</h2>
+<p><a data-i18n="Watch Detroit neighborhood walking tours" href="https://www.youtube.com/results?search_query=Detroit+neighborhood+walking+tour">Watch Detroit neighborhood walking tours</a></p>
+<p><a data-i18n="Watch videos about Corktown" href="https://www.youtube.com/results?search_query=Corktown+Detroit+tour">Watch videos about Corktown</a></p>
+
+</main>
+<footer class="mt-auto"><p data-i18n="Detroit Hidden Gems">Detroit Hidden Gems</p><p class="locale-info"><span data-i18n="Regional format example:">Regional format example:</span> <span id="formatted-date"></span> | <span data-i18n="Example number:">Example number:</span> <span id="formatted-number"></span></p></footer>
+
+<script src="translations.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

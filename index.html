@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detroit Hidden Gems - Home</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+<header >
+<div class="brand-mark" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+<h1 data-i18n="Detroit Hidden Gems">Detroit Hidden Gems</h1>
+<p data-i18n="Find the Detroit You Haven't Discovered Yet">Find the Detroit You Haven't Discovered Yet</p>
+<nav class="flex flex-wrap justify-center">
+<a class="nav-link" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> <span data-i18n="Home">Home</span></a>
+<a class="nav-link" href="explore.html"><i class="fa-solid fa-compass" aria-hidden="true"></i> <span data-i18n="Explore">Explore</span></a>
+<a class="nav-link" href="neighborhoods.html"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> <span data-i18n="Neighborhoods">Neighborhoods</span></a>
+<a class="nav-link" href="places.html"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> <span data-i18n="Places">Places</span></a>
+<a class="nav-link" href="about.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-i18n="About">About</span></a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Dark mode</span></button>
+<label class="language-control" for="language-select">Language: <select aria-label="Select language" id="language-select"><option value="en">English</option><option value="es">Español</option></select></label></nav>
+</header>
+
+<main class="max-w-6xl mx-auto">
+
+<h2 data-i18n="Discover Detroit">Discover Detroit</h2>
+
+<p data-i18n="Detroit has many interesting places to visit. This website shares ideas for food, art, parks, shopping, neighborhoods, history, and entertainment.">Detroit has many interesting places to visit. This website shares ideas for food, art, parks, shopping, neighborhoods, history, and entertainment.</p>
+
+<img alt="City buildings and streets" class="main-image" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+
+<h2 data-i18n="Start Exploring">Start Exploring</h2>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Art and Culture">Art and Culture</h3>
+<img alt="Colorful artwork" src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Find murals, galleries, museums, and public art around Detroit.">Find murals, galleries, museums, and public art around Detroit.</p>
+<p><a data-i18n="Explore art and culture" href="explore.html">Explore art and culture</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Outdoor Places">Outdoor Places</h3>
+<img alt="Green outdoor area" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Visit parks, walk along the river, or spend time outside.">Visit parks, walk along the river, or spend time outside.</p>
+<p><a data-i18n="Find places to visit" href="places.html">Find places to visit</a></p>
+</div>
+
+<div class="card">
+<span class="card-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+<h3 data-i18n="Neighborhoods and Local Businesses">Neighborhoods and Local Businesses</h3>
+<img alt="Local market" src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<p data-i18n="Learn about different parts of Detroit and support local stores and restaurants.">Learn about different parts of Detroit and support local stores and restaurants.</p>
+<p><a data-i18n="View neighborhoods" href="neighborhoods.html">View neighborhoods</a></p>
+</div>
+
+<h2 data-i18n="Detroit Videos">Detroit Videos</h2>
+<p><a data-i18n="Watch Detroit travel videos on YouTube" href="https://www.youtube.com/results?search_query=Detroit+Michigan+travel+guide">Watch Detroit travel videos on YouTube</a></p>
+
+</main>
+
+<footer class="mt-auto"><p data-i18n="Detroit Hidden Gems">Detroit Hidden Gems</p><p class="locale-info"><span data-i18n="Regional format example:">Regional format example:</span> <span id="formatted-date"></span> | <span data-i18n="Example number:">Example number:</span> <span id="formatted-number"></span></p></footer>
+
+<script src="translations.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
